@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.idea
+# Virtual environments
+venv/
+env/
+.venv/
+conda_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Secrets and Environment Variables
+.env
+secrets.json
+
+# Datasets and Large Files 
+# (Remove the # if you want to ignore all CSVs/models, or specify exact file names)
+# *.csv
+# *.xlsx
+# *.parquet
+# *.h5
+# *.pkl
+# *.pt
+# *.pth
